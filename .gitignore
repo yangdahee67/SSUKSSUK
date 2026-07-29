@@ -86,3 +86,6 @@ exec/
 
 # Local metadata for the clean public Git history
 .public-git/
+
+# Local-only career and interview notes
+Local/
