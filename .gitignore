@@ -1,0 +1,88 @@
+# ===========================================
+# Git Ignore
+# ===========================================
+
+# Environment files (IMPORTANT: Never commit .env)
+.env
+*.env.local
+*.env.production
+
+# Certbot certificates (server only)
+Infrastructure/certbot/conf/
+Infrastructure/certbot/www/
+Infrastructure/certbot/logs/
+
+# IDE
+.idea/
+**/.idea/
+*.iml
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Build outputs
+build/
+target/
+dist/
+out/
+
+# Dependencies
+node_modules/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+#claude
+.claude/
+.mcp.json
+
+# Jetson 관련 제외
+__pycache__/
+*.pyc
+build/
+devel/
+venv/
+.venv/
+Edge/Jetson/config.json
+Edge/Jetson/setting.json
+Edge/Jetson/models/
+
+# STM
+# Build artifacts (컴파일 결과물)
+Debug/
+Release/
+
+# IDE settings (개인 설정 파일)
+.settings/
+*.launch
+
+# Toolchain generated (자동 생성 파일)
+*.o
+*.d
+*.elf
+*.map
+*.list
+*.hex
+*.bin
+
+# Mobile secrets / local signing
+Frontend/android/app/google-services.json
+Frontend/android/app/*.keystore
+Frontend/android/app/*.jks
+
+# Database exports and private delivery documents
+*.sql
+exec/
+
+# Local metadata for the clean public Git history
+.public-git/

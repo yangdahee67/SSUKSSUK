@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "claim": {
+    "claim_state": "UNCLAIMED",
+    "user_id": null
+  },
+  "binding": {
+    "plant_id": null,
+    "binding_state": "UNBOUND",
+    "species": null,
+    "led_time": null,
+    "ideal_ranges": null
+  },
+  "mode": "MANUAL",
+  "seq": {
+    "SENSOR_UPLINK": 0,
+    "ACTION_RESULT": 0
+  },
+  "anomaly_state": {
+    "open": {
+      "WATER_LEVEL": false,
+      "NUTRIENT_CONC": false,
+      "TEMPERATURE": false,
+      "HUMIDITY": false
+    }
+  },
+  "outbox": {
+    "enabled": true,
+    "max_items": 200,
+    "items": []
+  }
+}
